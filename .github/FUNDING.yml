@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام الحضور</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial; direction: rtl; background: #f0f2f5; }
+        .container { max-width: 500px; margin: 50px auto; padding: 20px; }
+        .card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #333; margin-bottom: 20px; text-align: center; }
+        .btn { background: #007bff; color: white; padding: 10px 20px; border: none; border-radius: 5px; width: 100%; margin: 10px 0; cursor: pointer; }
+        .btn:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>🚀 نظام الحضور جاهز على GitHub</h1>
+            <p>النظام الكامل متاح للتنزيل والتشغيل المجاني.</p>
+            
+            <h3>📥 رابط التنزيل:</h3>
+            <a href="https://github.com/yourusername/attendance-system/archive/refs/heads/main.zip" 
+               class="btn">تحميل المشروع كاملاً</a>
+            
+            <h3>📚 توثيق المشروع:</h3>
+            <p>يحتوي المشروع على:</p>
+            <ul>
+                <li>خادم Node.js كامل</li>
+                <li>قاعدة بيانات SQLite</li>
+                <li>واجهة عربية متكاملة</li>
+                <li>شيفرات مصدرية كاملة</li>
+            </ul>
+            
+            <h3>⚡ تشغيل سريع:</h3>
+            <pre style="background: #f8f9fa; padding: 10px; border-radius: 5px;">
+1. حمل الملفات
+2. افتح terminal
+3. npm install
+4. npm start
+5. افتح http://localhost:3000</pre>
+        </div>
+    </div>
+</body>
+</html>
